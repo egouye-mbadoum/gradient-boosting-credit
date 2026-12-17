@@ -1,13 +1,21 @@
+# Thème du tableau de bord (palette : bleu nuit, sarcelle, corail, gris doux)
 [theme]
 base = "light"
-primaryColor = "#1f5fa8"
-backgroundColor = "#f5f7fa"
-secondaryBackgroundColor = "#eef4fb"
-textColor = "#13233a"
-font = "sans serif"
+primaryColor = "#0E8074"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F7FB"
+textColor = "#14213D"
+font = "Inter, Arial, sans-serif"
+headingFont = "Space Grotesk, Arial, sans-serif"
+baseRadius = "10px"
 
-[client]
-toolbarMode = "minimal"
+[server]
+headless = true
+# Accessible uniquement depuis cet ordinateur
+address = "localhost"
+# Sert les polices du dossier static/ (aucun accès internet)
+enableStaticServing = true
 
 [browser]
+# Aucune statistique envoyée à l'extérieur
 gatherUsageStats = false
